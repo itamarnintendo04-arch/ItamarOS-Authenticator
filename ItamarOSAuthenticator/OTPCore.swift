@@ -246,7 +246,7 @@ enum GoogleMigration {
             case (5, 0): digits = try reader.readVarint()
             case (6, 0): type = try reader.readVarint()
             case (7, 0): counter = try reader.readVarint()
-            default: try reader.skip(wire)
+            default: try reader.skip(key.1)
             }
         }
         let algorithmName: String
