@@ -4,6 +4,7 @@ import PhotosUI
 import CoreImage
 import UIKit
 
+@MainActor
 struct AddAccountView: View {
     @EnvironmentObject private var vault: OTPVault
     @Environment(\.dismiss) private var dismiss

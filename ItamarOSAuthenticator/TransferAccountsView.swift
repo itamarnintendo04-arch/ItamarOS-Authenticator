@@ -4,6 +4,7 @@ import CoreImage.CIFilterBuiltins
 import UIKit
 
 /// Moves accounts between phones using the same QR "Transfer accounts" format as Google Authenticator.
+@MainActor
 struct TransferAccountsView: View {
     @EnvironmentObject private var vault: OTPVault
     @Environment(\.dismiss) private var dismiss
@@ -43,6 +44,7 @@ struct TransferAccountsView: View {
     }
 }
 
+@MainActor
 struct ExportSelectionView: View {
     @EnvironmentObject private var vault: OTPVault
     @State private var selected: Set<UUID> = []

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@MainActor
 struct CodesView: View {
     @EnvironmentObject private var vault: OTPVault
     @State private var addAccount = false
@@ -69,6 +70,7 @@ struct CodesView: View {
     }
 }
 
+@MainActor
 struct CodeRow: View {
     @EnvironmentObject private var vault: OTPVault
     let entry: OTPEntry
@@ -145,6 +147,7 @@ struct ContentUnavailablePlaceholder: View {
     }
 }
 
+@MainActor
 struct EditAccountView: View {
     @EnvironmentObject private var vault: OTPVault
     @Environment(\.dismiss) private var dismiss

@@ -240,6 +240,7 @@ final class OTPVault: ObservableObject {
     }
 }
 
+@MainActor
 struct AppHome: View {
     @EnvironmentObject private var vault: OTPVault
     @Environment(\.scenePhase) private var scenePhase
