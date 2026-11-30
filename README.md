@@ -2,9 +2,12 @@
 
 Native iOS authenticator for ItamarOS (SwiftUI, iOS 16+).
 
-**Current implementation (v1.3):**
-- Six-digit TOTP/HOTP verification codes (SHA-1, SHA-256, SHA-512)
-- Import a standard \`otpauth://\` QR code or enter a Base32 setup key
+**Current implementation (v1.5):**
+- TOTP/HOTP verification codes with 6, 7 or 8 digits (SHA-1, SHA-256, SHA-512)
+- Google Authenticator–style code list: tap to copy (clipboard clears after 60 s), countdown ring that turns red in the last 5 seconds, search, rename, drag to reorder, delete with confirmation
+- Add accounts by scanning a QR code, picking a QR image from Photos, opening an \`otpauth://\` link, or entering a Base32 setup key (time or counter based)
+- **Transfer accounts** compatible with Google Authenticator: import its \`otpauth-migration://\` export QR codes, and export selected accounts as QR codes (10 per code, protected by Face ID/passcode)
+- Optional app lock that re-locks when the app goes to the background; codes are hidden in the app switcher
 - Store secrets in iOS Keychain, not UserDefaults
 - Refresh codes automatically and show expiry
 - Link a verified ItamarOS account by email OTP to receive sign-in approvals
