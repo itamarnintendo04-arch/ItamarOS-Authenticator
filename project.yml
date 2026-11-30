@@ -6,8 +6,8 @@ settings:
     SWIFT_VERSION: '5.0'
     IPHONEOS_DEPLOYMENT_TARGET: '16.0'
     TARGETED_DEVICE_FAMILY: '1,2'
-    MARKETING_VERSION: '1.4.0'
-    CURRENT_PROJECT_VERSION: '6'
+    MARKETING_VERSION: '1.5.0'
+    CURRENT_PROJECT_VERSION: '7'
     CODE_SIGNING_ALLOWED: NO
 targets:
   ItamarOSAuthenticator:
@@ -22,11 +22,16 @@ targets:
       path: ItamarOSAuthenticator/Info.plist
       properties:
         CFBundleDisplayName: ItamarOS Authenticator
-        CFBundleShortVersionString: '1.4.0'
-        CFBundleVersion: '6'
+        CFBundleShortVersionString: '1.5.0'
+        CFBundleVersion: '7'
         NSCameraUsageDescription: Scan QR codes to add authenticator accounts.
         NSFaceIDUsageDescription: Protect authentication codes and approve ItamarOS sign-in requests.
         UILaunchScreen: {}
+        CFBundleURLTypes:
+          - CFBundleURLName: net.itamaros.authenticator.otpauth
+            CFBundleURLSchemes:
+              - otpauth
+              - otpauth-migration
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         UISupportedInterfaceOrientations~ipad:
